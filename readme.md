@@ -14,7 +14,7 @@ Python automation script that organizes files into categorized folders based on 
 - `.jpg`, `.png` → Images
 - `.pdf` → PDF_Files
 
-## Built With
+##    Built With
 - Python
 - os
 - shutil
